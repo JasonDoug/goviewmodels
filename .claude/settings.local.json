@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(brv status:*)",
+      "Bash(brv query:*)",
+      "Bash(go mod init:*)",
+      "Bash(curl:*)",
+      "Bash(tar:*)",
+      "Bash(export PATH=\"/home/jason/.local/go/bin:$HOME/go/bin:$PATH\")",
+      "Bash(export GOPATH=\"$HOME/go\")",
+      "Bash(go version:*)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(go build:*)",
+      "Bash(/home/jason/Projects/clones/goviewmodels/goviewmodels list:*)",
+      "Bash(/home/jason/Projects/clones/goviewmodels/goviewmodels scan:*)",
+      "Bash(brv curate \"goviewmodels is a Go TUI application for discovering and managing local AI model files. Architecture: main.go -> cmd/{root,scan,list}.go \\(Cobra CLI\\) -> internal/{model,scanner,repository,config,tui}. Key dependencies: bubbletea, lipgloss, evertras/bubble-table, cobra, go-humanize. The scanner discovers GGUF and SafeTensors models from Ollama, LM Studio, GPT4All, Jan, LocalAI, koboldcpp, text-gen-webui, llama.cpp. Ollama uses manifest-based discovery \\(manifest JSON -> blob paths\\). The repository creates hardlinks \\(with symlink fallback for cross-device\\) at ~/.goviewmodels/library/{source}/{model_name}/. TUI uses bubble-table with sortable/filterable columns \\(Name, Size, Format, Quant, VRAM Est, Context, Params, Source, Link\\). GGUF parser reads binary headers \\(v2/v3\\) extracting architecture, context_length, embedding_length, block_count, file_type \\(quant\\). VRAM estimation: model_size + KV_cache + 10% overhead.\" -f main.go -f internal/model/model.go -f internal/scanner/gguf.go -f internal/tui/app.go -f internal/repository/repo.go)"
+    ]
+  }
+}

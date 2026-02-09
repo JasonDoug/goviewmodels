@@ -1,0 +1,54 @@
+{
+  "createdAt": "2026-02-09T15:46:04.047Z",
+  "files": {
+    "design/context.md": {
+      "hash": "49ef42356c863972402c28839a64b11bb547aff4beb98ad34f68ff6abeb8c189",
+      "size": 230
+    },
+    "structure/context.md": {
+      "hash": "321dc5b0142eae18711615aff2d47c3c44c04eae600187db189a42205e58ce74",
+      "size": 199
+    },
+    "design/architecture/context.md": {
+      "hash": "c3b1e082389a90286b80ba0441ac373f6cee1156c301a52feb8651e1a9474aba",
+      "size": 163
+    },
+    "design/architecture/system_overview.md": {
+      "hash": "367a24ac74c9608f96039d884e37cd33d548c91342aa2338d185ec17afd91fdc",
+      "size": 894
+    },
+    "structure/data_models/model_representation.md": {
+      "hash": "116006377f76fd103ca964b49a18a40774858083c772d94945ae13c56cdd19ce",
+      "size": 634
+    },
+    "structure/data_models/context.md": {
+      "hash": "42e91f21e421457fa0f570e3fef075241b8f8a3dcf157af34aa82aba074effea",
+      "size": 128
+    },
+    "structure/repository/context.md": {
+      "hash": "a89310eb244865087cbb1c19dbb050575a6daa91c1b97ef99c59b3f8c12ee751",
+      "size": 148
+    },
+    "structure/repository/model_management_and_linking.md": {
+      "hash": "6b159e812c00ceb199a3e2dc3f4273cfbae641da3ebb328bb6fd7cc91fb79ac5",
+      "size": 637
+    },
+    "structure/tui/context.md": {
+      "hash": "96f10948f977a95615be8edc59d9f59cc864202fbe8aaa46a6fa43ec5cddd472",
+      "size": 125
+    },
+    "structure/tui/terminal_user_interface.md": {
+      "hash": "fe0621c532b6b6e144c240a848e444b6998a1e692398aa38a8fa222f21668db3",
+      "size": 617
+    },
+    "structure/scanner/context.md": {
+      "hash": "26fb1bbc6eef617c52d97b7a01699d64517075c2963bc72c7a42f904e999cdd1",
+      "size": 128
+    },
+    "structure/scanner/model_discovery_and_gguf_parsing.md": {
+      "hash": "e59f1e33b3d8303b10b893e363626a478cf63d5ca72cc1b9bb6713fb04366541",
+      "size": 633
+    }
+  },
+  "version": 1
+}
