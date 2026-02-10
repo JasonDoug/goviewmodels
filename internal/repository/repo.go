@@ -11,8 +11,8 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/jason/goviewmodels/internal/config"
-	"github.com/jason/goviewmodels/internal/model"
+	"github.com/JasonDoug/goviewmodels/internal/config"
+	"github.com/JasonDoug/goviewmodels/internal/model"
 )
 
 // Manifest tracks all linked models.

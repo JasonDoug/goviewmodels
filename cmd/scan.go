@@ -6,10 +6,10 @@ import (
 	"github.com/dustin/go-humanize"
 	"github.com/spf13/cobra"
 
-	"github.com/jason/goviewmodels/internal/config"
-	"github.com/jason/goviewmodels/internal/model"
-	"github.com/jason/goviewmodels/internal/repository"
-	"github.com/jason/goviewmodels/internal/scanner"
+	"github.com/JasonDoug/goviewmodels/internal/config"
+	"github.com/JasonDoug/goviewmodels/internal/model"
+	"github.com/JasonDoug/goviewmodels/internal/repository"
+	"github.com/JasonDoug/goviewmodels/internal/scanner"
 )
 
 var scanCmd = &cobra.Command{

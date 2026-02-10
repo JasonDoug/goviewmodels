@@ -7,7 +7,7 @@ import (
 	"runtime"
 	"strings"
 
-	"github.com/jason/goviewmodels/internal/model"
+	"github.com/JasonDoug/goviewmodels/internal/model"
 )
 
 // AppDefinition describes how to find models for a specific AI application.

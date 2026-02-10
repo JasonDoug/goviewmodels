@@ -12,7 +12,7 @@
 The easiest way to install goviewmodels is using `go install`:
 
 ```bash
-go install github.com/jason/goviewmodels@latest
+go install github.com/JasonDoug/goviewmodels@latest
 ```
 
 This will download, compile, and install the latest version of goviewmodels to your `$GOPATH/bin` directory.
@@ -22,7 +22,7 @@ This will download, compile, and install the latest version of goviewmodels to y
 #### Clone the Repository
 
 ```bash
-git clone https://github.com/jason/goviewmodels.git
+git clone https://github.com/JasonDoug/goviewmodels.git
 cd goviewmodels
 ```
 
@@ -48,7 +48,7 @@ Make sure `~/bin` is in your `$PATH`.
 
 ### 3. Download Pre-built Binaries
 
-Check the [Releases](https://github.com/jason/goviewmodels/releases) page for pre-built binaries for your platform.
+Check the [Releases](https://github.com/JasonDoug/goviewmodels/releases) page for pre-built binaries for your platform.
 
 ## Verification
 

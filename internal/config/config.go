@@ -5,7 +5,7 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/jason/goviewmodels/internal/model"
+	"github.com/JasonDoug/goviewmodels/internal/model"
 )
 
 const (

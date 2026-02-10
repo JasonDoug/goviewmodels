@@ -8,10 +8,10 @@ import (
 	tea "github.com/charmbracelet/bubbletea"
 	"github.com/charmbracelet/lipgloss"
 
-	"github.com/jason/goviewmodels/internal/config"
-	"github.com/jason/goviewmodels/internal/model"
-	"github.com/jason/goviewmodels/internal/repository"
-	"github.com/jason/goviewmodels/internal/scanner"
+	"github.com/JasonDoug/goviewmodels/internal/config"
+	"github.com/JasonDoug/goviewmodels/internal/model"
+	"github.com/JasonDoug/goviewmodels/internal/repository"
+	"github.com/JasonDoug/goviewmodels/internal/scanner"
 )
 
 // ViewState tracks which view is currently active.

@@ -8,8 +8,8 @@ import (
 	"github.com/dustin/go-humanize"
 	"github.com/spf13/cobra"
 
-	"github.com/jason/goviewmodels/internal/config"
-	"github.com/jason/goviewmodels/internal/scanner"
+	"github.com/JasonDoug/goviewmodels/internal/config"
+	"github.com/JasonDoug/goviewmodels/internal/scanner"
 )
 
 var listCmd = &cobra.Command{

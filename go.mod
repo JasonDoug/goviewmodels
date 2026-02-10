@@ -1,4 +1,4 @@
-module github.com/jason/goviewmodels
+module github.com/JasonDoug/goviewmodels
 
 go 1.24.2
 

@@ -11,7 +11,7 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/jason/goviewmodels/internal/model"
+	"github.com/JasonDoug/goviewmodels/internal/model"
 )
 
 // ScanOptions configures the scanner.

@@ -8,7 +8,7 @@ import (
 	"github.com/dustin/go-humanize"
 	"github.com/evertras/bubble-table/table"
 
-	"github.com/jason/goviewmodels/internal/model"
+	"github.com/JasonDoug/goviewmodels/internal/model"
 )
 
 const (

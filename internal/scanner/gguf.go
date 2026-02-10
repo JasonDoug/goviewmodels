@@ -8,7 +8,7 @@ import (
 	"os"
 	"strings"
 
-	"github.com/jason/goviewmodels/internal/model"
+	"github.com/JasonDoug/goviewmodels/internal/model"
 )
 
 const (

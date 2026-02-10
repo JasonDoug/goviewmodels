@@ -1,6 +1,7 @@
 # goviewmodels
 
-[![Go Report Card](https://goreportcard.com/badge/github.com/jason/goviewmodels)](https://goreportcard.com/report/github.com/jason/goviewmodels)
+[![Build Status](https://github.com/JasonDoug/goviewmodels/workflows/CI/badge.svg)](https://github.com/JasonDoug/goviewmodels/actions)
+[![Go Report Card](https://goreportcard.com/badge/github.com/JasonDoug/goviewmodels)](https://goreportcard.com/report/github.com/JasonDoug/goviewmodels)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 A terminal-based tool for discovering, browsing, and managing local AI model files across multiple AI applications.
@@ -19,10 +20,12 @@ A terminal-based tool for discovering, browsing, and managing local AI model fil
 
 ## Installation
 
+
+
 ### From Source
 
 ```bash
-git clone https://github.com/jason/goviewmodels.git
+git clone https://github.com/JasonDoug/goviewmodels.git
 cd goviewmodels
 go build -o goviewmodels .
 ```
@@ -30,7 +33,7 @@ go build -o goviewmodels .
 ### Using Go Install
 
 ```bash
-go install github.com/jason/goviewmodels@latest
+go install github.com/JasonDoug/goviewmodels@latest
 ```
 
 ## Quick Start
@@ -163,7 +166,7 @@ goviewmodels provides VRAM estimates for GGUF models based on quantization type 
 
 ```bash
 # Clone the repository
-git clone https://github.com/jason/goviewmodels.git
+git clone https://github.com/JasonDoug/goviewmodels.git
 cd goviewmodels
 
 # Build

@@ -10,8 +10,8 @@ import (
 	"github.com/charmbracelet/lipgloss"
 	"github.com/dustin/go-humanize"
 
-	"github.com/jason/goviewmodels/internal/model"
-	"github.com/jason/goviewmodels/internal/scanner"
+	"github.com/JasonDoug/goviewmodels/internal/model"
+	"github.com/JasonDoug/goviewmodels/internal/scanner"
 )
 
 // DetailModel displays detailed model information with scrolling.
