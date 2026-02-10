@@ -147,8 +147,12 @@ func (a *App) Update(msg tea.Msg) (tea.Model, tea.Cmd) {
 func (a *App) handleKey(msg tea.KeyMsg) (tea.Model, tea.Cmd) {
 	switch a.state {
 	case ViewTable:
-		// Don't intercept keys while filtering.
-		if a.table.table.GetIsFilterActive() {
+		// When the filter input is focused, only intercept Escape to cancel.
+		if a.table.table.GetIsFilterInputFocused() {
+			if key.Matches(msg, DefaultKeys.Escape) {
+				a.table.table = a.table.table.Focused(true)
+				return a, nil
+			}
 			var cmd tea.Cmd
 			a.table.table, cmd = a.table.table.Update(msg)
 			return a, cmd
@@ -327,7 +331,7 @@ func (a *App) doLink(m *model.ModelInfo) tea.Cmd {
 // RunTUI launches the bubbletea program.
 func RunTUI(cfg *config.Config, repo *repository.Repository, models []model.ModelInfo, scanOpts scanner.ScanOptions) error {
 	app := NewApp(cfg, repo, models, scanOpts)
-	p := tea.NewProgram(app, tea.WithAltScreen(), tea.WithMouseCellMotion())
+	p := tea.NewProgram(app, tea.WithAltScreen())
 	_, err := p.Run()
 	return err
 }
